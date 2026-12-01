@@ -1,4 +1,3 @@
-# whats-in-your-kitchen
 # What’s In Your Kitchen?
 
 Find something to bake with what you already have. Choose ingredients from your pantry and discover recipes that use them, from banana oat cookies and blueberry muffins to focaccia and no-bake treats.
